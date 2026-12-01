@@ -5,7 +5,7 @@
 [submodule "HeatStressR"]
 	path = HeatStressR
 	url = https://github.com/zyf0717/HeatStressR
-	branch = v3.0.0
+	branch = v3.1.0
 [submodule "lwbgt"]
 	path = lwbgt
 	url = https://github.com/zyf0717/lwbgt
