@@ -11,3 +11,8 @@
 	url = https://github.com/zyf0717/lwbgt
 	branch = v1.3.0
 	subdir = r
+[submodule "rccwbgt"]
+	path = rccwbgt
+	url = https://github.com/zyf0717/rccwbgt
+	branch = *release
+	subdir = r

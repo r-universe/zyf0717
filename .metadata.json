@@ -6,5 +6,9 @@
   {
     "package": "lwbgt",
     "releasetag": true
+  },
+  {
+    "package": "rccwbgt",
+    "releasetag": true
   }
 ]
