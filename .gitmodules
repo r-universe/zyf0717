@@ -14,5 +14,5 @@
 [submodule "rccwbgt"]
 	path = rccwbgt
 	url = https://github.com/zyf0717/rccwbgt
-	branch = *release
+	branch = v0.1.0
 	subdir = r
