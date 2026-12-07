@@ -9,7 +9,7 @@
 [submodule "lwbgt"]
 	path = lwbgt
 	url = https://github.com/zyf0717/lwbgt
-	branch = v1.3.0
+	branch = v1.4.0
 	subdir = r
 [submodule "rccwbgt"]
 	path = rccwbgt
